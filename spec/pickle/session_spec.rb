@@ -37,7 +37,7 @@ describe Pickle::Session do
     end
 
     it "should raise error if pickle_parser don't know about em" do
-      expect { subject.parse_infinity }.to raise_error(NoMethodError, /^undefined method `parse_infinity' for /)
+      expect { subject.parse_infinity }.to raise_error(NoMethodError, /^undefined method [`']parse_infinity' for /)
     end
   end
 
